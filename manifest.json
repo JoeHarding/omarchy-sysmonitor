@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "jwh.sysmonitor",
+  "name": "System Monitor",
+  "version": "2.0.0",
+  "author": "jwh",
+  "description": "Live CPU/RAM/GPU micro-meters and temperature in the bar; click for sparklines, per-core heatmap, thermals, I/O, and process inspector",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "System Monitor",
+    "description": "Live sparklines, per-core load, thermals, GPU, I/O, and top processes",
+    "category": "System",
+    "allowMultiple": false,
+    "defaults": {
+      "barMode": "meters"
+    },
+    "schema": [
+      {
+        "key": "barMode",
+        "type": "enum",
+        "label": "Bar display mode",
+        "options": [
+          "meters",
+          "vitals",
+          "power",
+          "minimal"
+        ],
+        "defaultValue": "meters"
+      }
+    ]
+  }
+}
